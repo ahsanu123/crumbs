@@ -178,6 +178,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -189,6 +190,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -200,6 +202,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -268,7 +271,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "0.0.0"
+      "sch_revision": "0.0.1"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -497,6 +500,7 @@
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -544,8 +548,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -677,13 +681,45 @@
         "uuid": "0b270349-c447-4a23-9513-3853791983fb"
       }
     ],
-    "used_designators": "",
+    "used_designators": "#PWR1-54,BT1-2,C1-17,CN1,Card1,D1-6,H1-4,J1-8,L1,Q1-3,R1-30,SW1-3,U1-8,U16,Y1",
     "variants": []
   },
   "sheets": [
     [
       "0b270349-c447-4a23-9513-3853791983fb",
       "miolari-esp32"
+    ],
+    [
+      "83d5129f-d9d6-4818-a2f5-6a2f286a806b",
+      "max17048"
+    ],
+    [
+      "9ad65f40-176a-4e2b-8e96-00dae71afc0a",
+      "bq24075"
+    ],
+    [
+      "256565b0-7685-48a1-91d5-286f60e67671",
+      "gpio_expansion"
+    ],
+    [
+      "cb747082-8a7f-4b9b-ae85-10ccb28ec88a",
+      "main"
+    ],
+    [
+      "b32126ef-0791-4c5a-8c65-8a1f5750e15c",
+      "rtc_pcf8563"
+    ],
+    [
+      "004a7a52-3c5b-4df8-8e4f-664fad383ff5",
+      "usdcard"
+    ],
+    [
+      "8a8dc136-0ae5-4ead-9bf8-e632da4e5e03",
+      "touch_lcd"
+    ],
+    [
+      "fd853469-0ed4-4d08-ae43-897cb5b56cd1",
+      "nor_flash"
     ]
   ],
   "text_variables": {},
