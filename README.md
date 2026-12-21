@@ -4,6 +4,10 @@
 
 <img width="1077" height="236"  alt="image" src="https://github.com/user-attachments/assets/f9069eed-a66f-4a07-acd1-b5adfbec736b" /> 
 
+
+<details>
+  <summary></summary>
+
 <img  src="./realistic-crumbs-logo.png" style="height: 250px; " align="right"/> 
 
 - Hardware Status ✔️ Production Done
@@ -25,3 +29,5 @@
 - [Emi's Reverse Engineer HCSR04](https://uglyduck.vajn.icu/ep/archive/2014/01/Making_a_better_HC_SR04_Echo_Locator.html)
 
 <sub>a long project with the hope of completion. created with ♥️ by ah...</sub>
+  
+</details>
