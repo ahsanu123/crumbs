@@ -681,7 +681,7 @@
         "uuid": "0b270349-c447-4a23-9513-3853791983fb"
       }
     ],
-    "used_designators": "#PWR1-54,BT1-2,C1-17,CN1,Card1,D1-6,H1-4,J1-8,L1,Q1-3,R1-30,SW1-3,U1-8,U16,Y1",
+    "used_designators": "#PWR1-61,BT1-2,C1-18,CN1,Card1,D1-6,H1-4,J1-18,JP1-25,L1,Q1-3,R1-30,SW1-3,U1-9,U16,Y1",
     "variants": []
   },
   "sheets": [
@@ -710,7 +710,7 @@
       "rtc_pcf8563"
     ],
     [
-      "004a7a52-3c5b-4df8-8e4f-664fad383ff5",
+      "cf95cdac-9fe2-4283-9e1b-97f14dd162a5",
       "usdcard"
     ],
     [
@@ -718,7 +718,7 @@
       "touch_lcd"
     ],
     [
-      "fd853469-0ed4-4d08-ae43-897cb5b56cd1",
+      "305c3882-03d1-40e9-b334-925596e8a666",
       "nor_flash"
     ]
   ],

@@ -5,6 +5,162 @@
 	(uuid "c1cbd853-739c-4d80-bb1b-4ee21cbdf328")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:C_Small"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.254 1.778 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Small"
+				(at 0.254 -2.032 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "capacitor cap"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Small_0_1"
+				(polyline
+					(pts
+						(xy -1.524 0.508) (xy 1.524 0.508)
+					)
+					(stroke
+						(width 0.3048)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.524 -0.508) (xy 1.524 -0.508)
+					)
+					(stroke
+						(width 0.3302)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 2.032)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Memory_Flash:W25Q16JVSS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -502,9 +658,51 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "mosi"
+		(exclude_from_sim no)
+		(at 153.416 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "210563a4-8240-4001-bc57-ab39e3a3af0f")
+	)
+	(text "miso"
+		(exclude_from_sim no)
+		(at 153.67 92.964 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "df541a9d-c69d-4ced-a557-e306e4f5a09a")
+	)
+	(junction
+		(at 106.68 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7c4ddc6a-afc8-4946-aaf6-fe104d76f13e")
+	)
+	(junction
+		(at 125.73 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b7cb2326-3f25-459e-af3d-d8fb3d9e9e0f")
+	)
 	(wire
 		(pts
-			(xy 106.68 77.47) (xy 106.68 80.01)
+			(xy 77.47 90.17) (xy 77.47 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0435397e-71ee-4f07-baae-f6d63652e2e0")
+	)
+	(wire
+		(pts
+			(xy 106.68 77.47) (xy 106.68 78.74)
 		)
 		(stroke
 			(width 0)
@@ -514,23 +712,43 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 95.25) (xy 116.84 95.25)
+			(xy 116.84 97.79) (xy 125.73 97.79)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "39c77966-a658-4e78-9aa9-2e1de1934e70")
+		(uuid "57fa6a36-0963-41bb-9724-6a28d1376147")
 	)
 	(wire
 		(pts
-			(xy 135.89 97.79) (xy 116.84 97.79)
+			(xy 77.47 78.74) (xy 106.68 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "77c7ef87-a977-4731-acef-584ab5eef8ef")
+		(uuid "59cd8b40-0711-4de5-ac08-00fee6369142")
+	)
+	(wire
+		(pts
+			(xy 125.73 97.79) (xy 125.73 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5db29583-6fcd-4763-ba53-50a0897fa8fd")
+	)
+	(wire
+		(pts
+			(xy 116.84 95.25) (xy 125.73 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64fba1ac-b425-4eb4-bf69-60dcaf31bd53")
 	)
 	(wire
 		(pts
@@ -564,6 +782,26 @@
 	)
 	(wire
 		(pts
+			(xy 125.73 95.25) (xy 125.73 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0bf7a94-a495-4940-9390-c8999edb24ec")
+	)
+	(wire
+		(pts
+			(xy 106.68 78.74) (xy 106.68 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b76c3193-8bdb-440f-a539-5af0610301aa")
+	)
+	(wire
+		(pts
 			(xy 106.68 106.68) (xy 106.68 105.41)
 		)
 		(stroke
@@ -574,6 +812,26 @@
 	)
 	(wire
 		(pts
+			(xy 77.47 100.33) (xy 77.47 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da0e3dbc-2de7-4deb-8ea5-969efc14965e")
+	)
+	(wire
+		(pts
+			(xy 125.73 78.74) (xy 106.68 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3add587-ccf6-4416-b360-281f1e8aefd4")
+	)
+	(wire
+		(pts
 			(xy 135.89 87.63) (xy 116.84 87.63)
 		)
 		(stroke
@@ -581,17 +839,6 @@
 			(type default)
 		)
 		(uuid "fee8d762-c295-4e52-9d4d-5f6f0219222b")
-	)
-	(hierarchical_label "nor_flash_io3"
-		(shape input)
-		(at 135.89 97.79 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "0ae2e482-7938-49f5-9d29-691ad2176eab")
 	)
 	(hierarchical_label "nor_flash_io0"
 		(shape input)
@@ -636,17 +883,6 @@
 			(justify left)
 		)
 		(uuid "7e1934ed-31e2-427e-95c3-3171b0d08cf5")
-	)
-	(hierarchical_label "nor_flash_io2"
-		(shape input)
-		(at 135.89 95.25 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "c10e2b1f-5635-451f-b2e6-2a401f6222ea")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -715,12 +951,172 @@
 			)
 		)
 		(pin "1"
-			(uuid "3e980d25-4c7d-42bb-a270-8b6441e74075")
+			(uuid "f8c59c4b-8a09-41ea-910f-e11f71be9bb0")
 		)
 		(instances
 			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/fd853469-0ed4-4d08-ae43-897cb5b56cd1"
+				(path "/0b270349-c447-4a23-9513-3853791983fb/305c3882-03d1-40e9-b334-925596e8a666"
 					(reference "#PWR052")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 77.47 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7a66c125-4f99-4efe-8af5-ad6b96101439")
+		(property "Reference" "#PWR055"
+			(at 77.47 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 77.597 104.7242 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 77.47 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 77.47 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "89f3c45b-131e-44d7-bacd-6db89eb3bef9")
+		)
+		(instances
+			(project "miolari-esp32"
+				(path "/0b270349-c447-4a23-9513-3853791983fb/305c3882-03d1-40e9-b334-925596e8a666"
+					(reference "#PWR055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 77.47 92.71 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "887c807e-081b-4c69-91b7-46ccb4d1287e")
+		(property "Reference" "C18"
+			(at 74.93 91.4462 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 74.93 93.9862 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 77.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 77.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 77.47 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "d43dfce5-08e3-46c1-8518-50e36f6ae6b5")
+		)
+		(pin "1"
+			(uuid "a0b2348d-7d14-4ba9-9451-974f045a07fd")
+		)
+		(instances
+			(project "miolari-esp32"
+				(path "/0b270349-c447-4a23-9513-3853791983fb/305c3882-03d1-40e9-b334-925596e8a666"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -793,11 +1189,11 @@
 			)
 		)
 		(pin "1"
-			(uuid "d46bc4ee-ced8-48c4-a206-4e58ab88252a")
+			(uuid "1c89c367-7526-41fa-bdad-4e2351606c93")
 		)
 		(instances
 			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/fd853469-0ed4-4d08-ae43-897cb5b56cd1"
+				(path "/0b270349-c447-4a23-9513-3853791983fb/305c3882-03d1-40e9-b334-925596e8a666"
 					(reference "#PWR051")
 					(unit 1)
 				)
@@ -872,32 +1268,32 @@
 			)
 		)
 		(pin "3"
-			(uuid "aedaf513-f591-4386-8ae7-f537187a00d2")
+			(uuid "9f56e74f-1305-4c13-a5ab-8a3ec06ee670")
 		)
 		(pin "4"
-			(uuid "a93ea872-c62a-493e-9e70-995a00c3937a")
+			(uuid "b1838488-1248-46c7-9c70-dac6a4c0bf14")
 		)
 		(pin "5"
-			(uuid "570caf2a-f9df-4989-a6bc-7f1d502c2a3e")
+			(uuid "682b57bd-956e-4079-b795-114803d79515")
 		)
 		(pin "8"
-			(uuid "ec4e6e2b-ea8b-4b0f-b306-55803d5ee459")
+			(uuid "5d6b3e16-ecc4-48e0-953a-2ab3209131de")
 		)
 		(pin "6"
-			(uuid "a9bcbd52-730c-4949-a93a-ca4bb3639b38")
+			(uuid "63995fe6-a029-498b-b2e7-ca673679240a")
 		)
 		(pin "2"
-			(uuid "1f230f6d-2be7-4640-86a9-35d865076b16")
+			(uuid "afcc8234-547f-4ea0-a91d-1f1779599259")
 		)
 		(pin "1"
-			(uuid "b1cca83c-6193-4720-9577-30da1c97b814")
+			(uuid "a87b0ec9-5e59-4500-aa81-09846fd36d82")
 		)
 		(pin "7"
-			(uuid "7f69f1da-8a4b-4a3d-890f-aca449370491")
+			(uuid "78b3825e-6928-4b07-ad56-9471d2427f5f")
 		)
 		(instances
 			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/fd853469-0ed4-4d08-ae43-897cb5b56cd1"
+				(path "/0b270349-c447-4a23-9513-3853791983fb/305c3882-03d1-40e9-b334-925596e8a666"
 					(reference "U16")
 					(unit 1)
 				)
