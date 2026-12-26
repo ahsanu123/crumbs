@@ -2518,105 +2518,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Mounting Hole without connection"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "mounting hole"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "MountingHole*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MountingHole_0_1"
-				(circle
-					(center 0 0)
-					(radius 1.27)
-					(stroke
-						(width 1.27)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Power_Protection:USBLC6-2P6"
 			(pin_names
 				(hide yes)
@@ -5389,12 +5290,6 @@
 		(uuid "da8a2f9b-5ac1-4a9b-8c4a-a275c15cb979")
 	)
 	(junction
-		(at 69.85 36.83)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "dbb89633-d5a2-498c-8246-0ac1fc8f8289")
-	)
-	(junction
 		(at 234.95 128.27)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5405,6 +5300,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee76d7c6-eb3d-445b-bfbd-bdded37afab8")
+	)
+	(junction
+		(at 69.85 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ef345a37-7cf0-4c57-a206-947c362c0b2c")
 	)
 	(junction
 		(at 171.45 46.99)
@@ -5862,6 +5763,16 @@
 	)
 	(wire
 		(pts
+			(xy 53.34 34.29) (xy 58.42 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "231c79de-d63f-40aa-9a60-60d6b3e8ddda")
+	)
+	(wire
+		(pts
 			(xy 78.74 157.48) (xy 68.58 157.48)
 		)
 		(stroke
@@ -5979,16 +5890,6 @@
 			(type default)
 		)
 		(uuid "2ffb14ad-5a96-4a5e-a308-ed5f025aaab4")
-	)
-	(wire
-		(pts
-			(xy 69.85 38.1) (xy 69.85 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "308bc040-9fea-4b24-a9a1-5e7ebc092316")
 	)
 	(wire
 		(pts
@@ -6132,6 +6033,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 34.29) (xy 69.85 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "416f263d-c8cf-4af1-9f81-1eb145a100f7")
+	)
+	(wire
+		(pts
 			(xy 266.7 80.01) (xy 256.54 80.01)
 		)
 		(stroke
@@ -6249,16 +6160,6 @@
 			(type default)
 		)
 		(uuid "4cbfe367-19d4-454e-9c36-77b73f14fe74")
-	)
-	(wire
-		(pts
-			(xy 58.42 34.29) (xy 53.34 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d6633d4-7e01-45b0-81ae-e22c6955f614")
 	)
 	(wire
 		(pts
@@ -6522,6 +6423,16 @@
 	)
 	(wire
 		(pts
+			(xy 66.04 34.29) (xy 69.85 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "758857c4-c47d-4f84-8e8f-1f33d390f7a8")
+	)
+	(wire
+		(pts
 			(xy 255.27 39.37) (xy 245.11 39.37)
 		)
 		(stroke
@@ -6629,16 +6540,6 @@
 			(type default)
 		)
 		(uuid "7ce0c70d-28e6-4e21-b183-ee37c0ebdce5")
-	)
-	(wire
-		(pts
-			(xy 66.04 34.29) (xy 69.85 34.29)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f0ee0b0-e9a5-4fcb-935b-b68d196d3881")
 	)
 	(wire
 		(pts
@@ -7412,16 +7313,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 34.29) (xy 69.85 36.83)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc71b645-15f8-4b24-9c77-e532aeb4e43d")
-	)
-	(wire
-		(pts
 			(xy 134.62 109.22) (xy 134.62 110.49)
 		)
 		(stroke
@@ -7749,6 +7640,16 @@
 			(type default)
 		)
 		(uuid "e9f8faa8-2cdb-4cd6-a08d-28b78fc93695")
+	)
+	(wire
+		(pts
+			(xy 69.85 36.83) (xy 69.85 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eac6a59e-3d94-4a76-b91c-12ecc00cdd79")
 	)
 	(wire
 		(pts
@@ -9905,82 +9806,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 271.78 160.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "152329b6-1040-4372-b6a8-50f6803a855f")
-		(property "Reference" "H3"
-			(at 270.764 156.718 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 274.32 161.2899 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 271.78 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 271.78 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 271.78 160.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 148.59 182.88 270)
 		(unit 1)
@@ -10353,82 +10178,6 @@
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
 					(reference "J8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 276.8467 160.0245 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "28f09c61-66c5-4274-986e-85e10862e4a6")
-		(property "Reference" "H4"
-			(at 275.8307 156.7225 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 279.3867 161.2944 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 276.8467 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 276.8467 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 276.8467 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
-					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -11000,82 +10749,6 @@
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
 					(reference "J15")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 266.6867 160.0245 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4f22fb26-a5c2-468b-b733-4442bca1bc56")
-		(property "Reference" "H2"
-			(at 265.6707 156.7225 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 269.2267 161.2944 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 266.6867 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 266.6867 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 266.6867 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
-					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -14944,82 +14617,6 @@
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
 					(reference "R22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 261.6067 160.0245 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f134adbd-cf6c-46aa-8cf4-0307a9128984")
-		(property "Reference" "H1"
-			(at 260.5907 156.7225 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 264.1467 161.2944 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_2mm"
-			(at 261.6067 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 261.6067 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 261.6067 160.0245 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "miolari-esp32"
-				(path "/0b270349-c447-4a23-9513-3853791983fb/cb747082-8a7f-4b9b-ae85-10ccb28ec88a"
-					(reference "H1")
 					(unit 1)
 				)
 			)
