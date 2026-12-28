@@ -4053,7 +4053,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FFC_FPC_LCD"
+		(property "Value" "lcd_connector"
 			(at 127.762 90.424 0)
 			(show_name no)
 			(do_not_autoplace no)

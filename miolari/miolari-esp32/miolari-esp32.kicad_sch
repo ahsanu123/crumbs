@@ -1105,6 +1105,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 160.02) (xy 201.93 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30192622-101b-4a6d-a006-352d5b3300fd")
+	)
+	(wire
+		(pts
 			(xy 199.39 81.28) (xy 199.39 60.96)
 		)
 		(stroke
@@ -1225,6 +1235,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 154.94) (xy 140.97 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60d6b483-70e4-4cb0-8b6d-d4ad28fcf84a")
+	)
+	(wire
+		(pts
 			(xy 162.56 59.69) (xy 160.02 59.69)
 		)
 		(stroke
@@ -1232,16 +1252,6 @@
 			(type default)
 		)
 		(uuid "60e5de01-0d6a-413e-a20e-db8534a8dfef")
-	)
-	(wire
-		(pts
-			(xy 92.6105 160.02) (xy 86.36 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66e0b9a6-656d-48a5-86b4-d1c7c858c97f")
 	)
 	(wire
 		(pts
@@ -1272,16 +1282,6 @@
 			(type default)
 		)
 		(uuid "6b7f9975-fa39-4607-9133-44706fcb23ce")
-	)
-	(wire
-		(pts
-			(xy 86.36 154.94) (xy 92.6888 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c083f83-7ed6-4c80-b620-554f365a7539")
 	)
 	(wire
 		(pts
@@ -1455,16 +1455,6 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 160.02) (xy 201.93 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bdcb2b6-5407-4842-aa67-8157fa47bb18")
-	)
-	(wire
-		(pts
 			(xy 123.19 58.42) (xy 116.84 58.42)
 		)
 		(stroke
@@ -1492,6 +1482,16 @@
 			(type default)
 		)
 		(uuid "a63dac35-1f80-4224-8854-b57fff2dc13e")
+	)
+	(wire
+		(pts
+			(xy 86.36 149.86) (xy 140.97 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a6f606c9-cbd4-4361-8a30-2f08e9079366")
 	)
 	(wire
 		(pts
@@ -1545,16 +1545,6 @@
 	)
 	(wire
 		(pts
-			(xy 86.36 149.86) (xy 92.6888 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb18b044-03ea-4db9-89ab-67bac03ede95")
-	)
-	(wire
-		(pts
 			(xy 256.54 31.75) (xy 239.522 31.75)
 		)
 		(stroke
@@ -1602,16 +1592,6 @@
 			(type default)
 		)
 		(uuid "cc3a53c0-eb0d-4d1f-928f-c5a04bf8242c")
-	)
-	(wire
-		(pts
-			(xy 92.71 149.86) (xy 140.97 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cd1ba918-11dd-4b7a-8b3a-a7e07c60170b")
 	)
 	(wire
 		(pts
@@ -1732,16 +1712,6 @@
 			(type default)
 		)
 		(uuid "e9edf69d-1b39-4497-8e63-179df3cce0a4")
-	)
-	(wire
-		(pts
-			(xy 92.71 154.94) (xy 140.97 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4a0904b-b27c-4732-8061-2c89ffa0fd0b")
 	)
 	(wire
 		(pts
@@ -1972,7 +1942,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FFC_FPC_LCD"
+		(property "Value" "expander_out"
 			(at 263.652 18.034 0)
 			(show_name no)
 			(do_not_autoplace no)

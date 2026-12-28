@@ -3443,7 +3443,7 @@
 		(fields_autoplaced yes)
 		(uuid "14c63109-513f-4bb0-9178-68d1785b161c")
 		(property "Reference" "U6"
-			(at 78.3941 33.02 0)
+			(at 78.3433 31.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3453,8 +3453,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "BQ24075RGT_DPPM"
-			(at 78.3941 35.56 0)
+		(property "Value" "BQ24075RGT"
+			(at 78.3433 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

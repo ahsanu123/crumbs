@@ -5462,7 +5462,7 @@
 				)
 			)
 		)
-		(property "Value" "MAX17048G+T10"
+		(property "Value" "MAX17048G"
 			(at 82.55 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
