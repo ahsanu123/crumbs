@@ -3961,7 +3961,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0a93ae75-6519-4354-b23c-92639723f2d6")
-		(property "Reference" "R13"
+		(property "Reference" "R27"
 			(at 127 71.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4025,7 +4025,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "R13")
+					(reference "R27")
 					(unit 1)
 				)
 			)
@@ -4042,7 +4042,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c4c105b-7498-4db5-822f-d91dd7d7d6ab")
-		(property "Reference" "J3"
+		(property "Reference" "J18"
 			(at 128.27 114.2999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4154,7 +4154,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "J3")
+					(reference "J18")
 					(unit 1)
 				)
 			)
@@ -4171,7 +4171,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4e126144-7558-4591-82bc-12c8588ae114")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR057"
 			(at 146.05 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4232,7 +4232,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "#PWR021")
+					(reference "#PWR057")
 					(unit 1)
 				)
 			)
@@ -4249,7 +4249,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "503ca652-4a1e-4040-b53e-70c7c4cc68b8")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR056"
 			(at 115.57 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -4310,7 +4310,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "#PWR023")
+					(reference "#PWR056")
 					(unit 1)
 				)
 			)
@@ -4415,7 +4415,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "aa83bd69-af8a-4e12-ac97-26912d9cd8c7")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR055"
 			(at 113.03 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -4475,7 +4475,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "#PWR046")
+					(reference "#PWR055")
 					(unit 1)
 				)
 			)
@@ -4493,7 +4493,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e53638aa-6602-4f2b-994b-06b6d6cbca84")
-		(property "Reference" "R16"
+		(property "Reference" "R29"
 			(at 148.59 52.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4557,7 +4557,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "R16")
+					(reference "R29")
 					(unit 1)
 				)
 			)
@@ -4575,7 +4575,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ec198ee9-cfe2-4be2-bc15-93b194dfdd1d")
-		(property "Reference" "R15"
+		(property "Reference" "R28"
 			(at 132.08 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4637,7 +4637,7 @@
 		(instances
 			(project "miolari-esp32"
 				(path "/0b270349-c447-4a23-9513-3853791983fb/8a8dc136-0ae5-4ead-9bf8-e632da4e5e03"
-					(reference "R15")
+					(reference "R28")
 					(unit 1)
 				)
 			)
